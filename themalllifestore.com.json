@@ -1,0 +1,73 @@
+{
+  "source": "https://themalllifestore.com/",
+  "tokens": {
+    "spacing": {
+      "scale": [5, 15, 40, 45, 80, 120],
+      "base_unit": 5
+    },
+    "typography": {
+      "families": ["DBAiry_Std", "GTFlexa_Ext"],
+      "scale": [
+        { "role": "hero-billboard", "size": "160px", "weight": "700", "family": "DBAiry_Std" },
+        { "role": "section-heading", "size": "96px", "weight": "700", "family": "DBAiry_Std" },
+        { "role": "card-title", "size": "20px", "weight": "400", "family": "GTFlexa_Ext" },
+        { "role": "body", "size": "19px", "weight": "500", "family": "GTFlexa_Ext" },
+        { "role": "nav-label", "size": "16px", "weight": "400", "family": "GTFlexa_Ext", "transform": "uppercase" }
+      ]
+    },
+    "colors": [
+      { "role": "background-primary", "value": "#000000" },
+      { "role": "background-inverted-section", "value": "#FFFFFF" },
+      { "role": "surface-dark", "value": "#1E1E1E" },
+      { "role": "surface-light-pill", "value": "#DADADA" },
+      { "role": "border-on-dark", "value": "#393939" },
+      { "role": "text-on-dark", "value": "#FFFFFF" },
+      { "role": "text-secondary-on-dark", "value": "#C6C6C6" },
+      { "role": "text-muted", "value": "#919191" },
+      { "role": "accent-brand-only", "value": "#FF0000" }
+    ],
+    "radius": ["20px", "14px", "5px", "50%"],
+    "shadows": [],
+    "image_ratios": [
+      { "usage": "hero-carousel", "ratio": "21:9 full-bleed" },
+      { "usage": "promo-card", "ratio": "1:1" },
+      { "usage": "trend-card", "ratio": "3:4" },
+      { "usage": "category-thumb", "ratio": "1:1" }
+    ],
+    "grid": { "max_width": "none (full-bleed)", "columns": "2-up promos / 4-up cards", "gutter": "40px", "header": "200px 970px 200px split around centered logo" },
+    "motion": {
+      "hover": "transform 0.4s ease-in-out",
+      "cinematic": "0.9s cubic-bezier(0.83, 0, 0.17, 1)"
+    }
+  },
+  "taste": [
+    {
+      "name": "Type Is the Billboard, Not the Heading",
+      "trigger": "When section headings were needed for a long scrolling homepage",
+      "decision": "Chose a two-tier cliff (96-160px display vs 16-20px utility text) over a graduated 5-step editorial scale",
+      "reason": "A mall visitor sees signs across an atrium, not document hierarchies; one giant word per section orients instantly while detail stays quiet",
+      "evidence": ["h1 160px/700 DBAiry_Std", "h2 96px/96px line-height", "next size down is 20px — a ~5x jump"]
+    },
+    {
+      "name": "Red Speaks Only as Brand, Never as Button",
+      "trigger": "When one loud accent (#FF0000) was available for the whole UI",
+      "decision": "Chose to restrict red to logo, giant headings, and marquee — keeping all interactive controls neutral (#1E1E1E / #DADADA pills) — over conventional red CTA buttons",
+      "reason": "If red marked actions it would stop meaning 'The Mall'; scarcity keeps the accent a voice and users find actions by position and contrast",
+      "evidence": ["accentCandidates for buttons: #1E1E1E, #DADADA, no red", "red appears only in display type and logo"]
+    },
+    {
+      "name": "Scene Cuts Instead of Page Flow",
+      "trigger": "When separating six different content modules (events, directory, trends, membership)",
+      "decision": "Chose hard full-width black-white ground inversions with zero gap over a continuous background with whitespace or divider rules",
+      "reason": "Each module becomes a self-contained poster; scrolling feels like walking between differently-lit zones of a store rather than reading a document",
+      "evidence": ["sectionGaps: none detected", "alternating grounds: #000 hero → #FFF HAPPENING → #000 DIRECTORY → #FFF TRENDS → #000 MEMBERSHIP"]
+    },
+    {
+      "name": "Photography Carries All Depth",
+      "trigger": "When cards, banners, and tiles needed visual separation",
+      "decision": "Chose zero shadows and flat color planes — depth lives only inside the photographs — over the card-shadow/gradient stack typical of retail and loyalty sites",
+      "reason": "Shadowed chrome competes with imagery; on a black ground a bright photo already floats, so the UI disappears and merchandise is the only dimensional thing on screen",
+      "evidence": ["0 perceivable box-shadows across 8000 sampled elements", "20px radius is the sole card treatment", "all grays pure, untinted"]
+    }
+  ]
+}

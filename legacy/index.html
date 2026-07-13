@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M Card — ทุกไลฟ์สไตล์ คือสิทธิพิเศษ</title>
+  <meta name="description" content="M Card บัตรสมาชิกจาก The Mall Group — ส่วนลด โปรโมชั่น คะแนนสะสม M Point และสิทธิพิเศษจากร้านค้าชั้นนำทั่วประเทศและทั่วโลก" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER : split nav around centered logo ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <button class="nav__icon" aria-label="ค้นหา">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <nav class="nav__links nav__links--left">
+        <a href="#promotions">Promotion</a>
+        <a href="#lifestyle">Lifestyle</a>
+      </nav>
+      <a href="#" class="nav__logo" aria-label="M Card หน้าแรก">
+        <span class="nav__logo-m">M</span>
+        <span class="nav__logo-sub">Card</span>
+      </a>
+      <nav class="nav__links nav__links--right">
+        <a href="#app">M Card App</a>
+        <a href="#membership">Membership</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="#join" class="pill pill--light">สมัคร M Card</a>
+      </div>
+      <button class="nav__burger" id="burger" aria-label="เมนู" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav__mobile" id="navMobile">
+      <a href="#promotions">Promotion</a>
+      <a href="#lifestyle">Lifestyle</a>
+      <a href="#app">M Card App</a>
+      <a href="#story">M Story</a>
+      <a href="#membership">Membership</a>
+      <a href="#join" class="pill pill--light">สมัคร M Card</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO : billboard type, red/white stacked lines ===== -->
+  <section class="hero">
+    <div class="hero__backdrop" aria-hidden="true"></div>
+    <p class="hero__eyebrow reveal">M CARD MEMBERSHIP — THE MALL GROUP</p>
+    <h1 class="hero__billboard">
+      <span class="hero__line hero__line--red reveal">สายกิน</span>
+      <span class="hero__line hero__line--red reveal">สายช้อป</span>
+      <span class="hero__line hero__line--red reveal">สายเที่ยว</span>
+      <span class="hero__line hero__line--white reveal">สายชิล</span>
+      <span class="hero__line hero__line--red reveal">สายบิวตี้</span>
+    </h1>
+    <p class="hero__sub reveal">ทุกไลฟ์สไตล์ คือสิทธิพิเศษ — ส่วนลด โปรโมชั่น คะแนนสะสม M Point<br />และคูปองอิเล็กทรอนิกส์จากร้านค้าชั้นนำทั่วประเทศและทั่วโลก</p>
+    <div class="hero__cta reveal">
+      <a href="#join" class="pill pill--light pill--lg">สมัครฟรี วันนี้</a>
+      <a href="#lifestyle" class="pill pill--outline pill--lg">สำรวจสิทธิพิเศษ</a>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE : giant red scrolling type ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marqueeTrack">
+      <span>PROMOTION&nbsp;&amp;&nbsp;PRIVILEGE&nbsp;—&nbsp;M&nbsp;CARD&nbsp;—&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ===== FEATURED PROMOS : 2-up square posters on black ===== -->
+  <section class="featured" id="promotions">
+    <div class="featured__grid">
+      <a href="#" class="poster reveal" style="--g1:#14093a;--g2:#ff0000">
+        <div class="poster__art">
+          <span class="poster__word">M&nbsp;VISA</span>
+        </div>
+        <div class="poster__caption">
+          <span class="poster__tag">Credit Card Promotion</span>
+          <h3>Bangkok Bank M Visa — สิทธิ์เหนือระดับของผู้ถือบัตรร่วม</h3>
+          <p>รับคะแนนสะสมเพิ่ม ส่วนลดเอ็กซ์คลูซีฟ คุ้มเกิน…ทุกการช้อป</p>
+        </div>
+      </a>
+      <a href="#" class="poster reveal" style="--g1:#001c10;--g2:#00d26a">
+        <div class="poster__art">
+          <span class="poster__word">OPPO</span>
+        </div>
+        <div class="poster__caption">
+          <span class="poster__tag">Member Only</span>
+          <h3>OPPO Find N6 ราคาพิเศษเฉพาะสมาชิก</h3>
+          <p>ข้อเสนอสุดเอ็กซ์คลูซีฟสำหรับสมาชิก M Card เท่านั้น</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== LIFESTYLE : white section, typographic tiles ===== -->
+  <section class="section section--light" id="lifestyle">
+    <h2 class="section__title reveal">LIFESTYLE</h2>
+    <p class="section__intro reveal">เลือกสายของคุณ — สิทธิพิเศษมีครบทุกไลฟ์สไตล์</p>
+    <div class="life-grid">
+      <a href="#" class="life-tile reveal"><em>01</em><strong>สายกิน</strong><span>ร้านอาหารและคาเฟ่ชื่อดัง ส่วนลดเฉพาะสมาชิก</span></a>
+      <a href="#" class="life-tile reveal"><em>02</em><strong>สายเพลย์</strong><span>กิจกรรมสนุกสำหรับทั้งครอบครัว</span></a>
+      <a href="#" class="life-tile reveal"><em>03</em><strong>สายเที่ยว</strong><span>เดินทางทั่วโลกกับ M Travel</span></a>
+      <a href="#" class="life-tile reveal"><em>04</em><strong>สายช้อป</strong><span>ห้างฯ และศูนย์การค้าในเครือ The Mall Group</span></a>
+      <a href="#" class="life-tile reveal"><em>05</em><strong>คลิกเดียวถึงห้างฯ</strong><span>ช้อปออนไลน์ที่ Monline.com</span></a>
+      <a href="#" class="life-tile reveal"><em>06</em><strong>สายชิล</strong><span>สิทธิพิเศษร้านค้าชั้นนำทั่วไทย</span></a>
+      <a href="#" class="life-tile reveal"><em>07</em><strong>สายอีเว้นท์</strong><span>งานอีเว้นท์และเวิร์กช็อปเอ็กซ์คลูซีฟ</span></a>
+      <a href="#" class="life-tile reveal"><em>08</em><strong>สายบิวตี้</strong><span>ความงามและสปาระดับพรีเมียม</span></a>
+      <a href="#" class="life-tile reveal"><em>09</em><strong>ทั่วโลก</strong><span>ใช้ M Card ได้ทั้งในและต่างประเทศ</span></a>
+    </div>
+  </section>
+
+  <!-- ===== APP : black poster section with phone ===== -->
+  <section class="section section--dark app" id="app">
+    <div class="app__inner">
+      <div class="app__text">
+        <h2 class="section__title section__title--left reveal">M CARD APP</h2>
+        <p class="section__intro section__intro--left reveal">สิทธิพิเศษทั้งหมด อยู่ในมือคุณ</p>
+        <ul class="app__features reveal">
+          <li>บัตรสมาชิกดิจิทัล ไม่ต้องพกบัตรจริง</li>
+          <li>คูปองอิเล็กทรอนิกส์ ใช้ได้ทันที</li>
+          <li>เช็กและแลกคะแนน M Point แบบเรียลไทม์</li>
+          <li>ไม่พลาดทุกโปรโมชั่นใกล้ตัว</li>
+        </ul>
+        <div class="app__badges reveal">
+          <a href="#" class="pill pill--light">App Store</a>
+          <a href="#" class="pill pill--light">Google Play</a>
+        </div>
+      </div>
+      <div class="phone reveal" id="tiltCard">
+        <div class="phone__screen">
+          <div class="phone__top">
+            <span class="phone__brand">M</span>
+            <span class="phone__hello">สวัสดี, คุณสมาชิก</span>
+          </div>
+          <div class="phone__card">
+            <span class="phone__card-label">M POINT</span>
+            <strong class="phone__card-points">128,450</strong>
+            <span class="phone__card-cta">แลกคูปองได้เลย →</span>
+          </div>
+          <div class="phone__tiles">
+            <span>สายกิน</span><span>สายช้อป</span><span>สายเที่ยว</span>
+          </div>
+          <div class="phone__note">คูปองใหม่ 3 ใบ รอคุณอยู่</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== M STORY : white section, 4-up portrait cards ===== -->
+  <section class="section section--light" id="story">
+    <h2 class="section__title reveal">M STORY</h2>
+    <p class="section__intro reveal">เรื่องราวไลฟ์สไตล์จากสมาชิกและพันธมิตร</p>
+    <div class="story-grid">
+      <a href="#" class="story-card reveal" style="--g1:#2a1503;--g2:#ff8a00">
+        <div class="story-card__art"><span>EAT</span></div>
+        <span class="story-card__cat">Eat &amp; Shout</span>
+        <h3>รวมร้านอาหารเด็ดที่สมาชิก M Card ห้ามพลาด</h3>
+      </a>
+      <a href="#" class="story-card reveal" style="--g1:#03200f;--g2:#00c46a">
+        <div class="story-card__art"><span>GOLF</span></div>
+        <span class="story-card__cat">Lifestyle</span>
+        <h3>สนามกอล์ฟสุดพรีเมียมสำหรับสายสปอร์ต</h3>
+      </a>
+      <a href="#" class="story-card reveal" style="--g1:#1c0530;--g2:#a55cff">
+        <div class="story-card__art"><span>KIDS</span></div>
+        <span class="story-card__cat">M Junior Club</span>
+        <h3>กิจกรรมสร้างสรรค์สำหรับสมาชิกตัวน้อย</h3>
+      </a>
+      <a href="#" class="story-card reveal" style="--g1:#00121c;--g2:#00a6ff">
+        <div class="story-card__art"><span>TRIP</span></div>
+        <span class="story-card__cat">M Travel</span>
+        <h3>เดินทางทั่วโลกพร้อมสิทธิพิเศษตลอดเส้นทาง</h3>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== MEMBERSHIP & PRIVILEGE : black, 4-up tiles ===== -->
+  <section class="section section--dark" id="membership">
+    <h2 class="section__title section__title--white reveal">MEMBERSHIP &amp; PRIVILEGE</h2>
+    <div class="member-grid">
+      <a href="#" class="member-tile reveal" style="--g1:#1a0330;--g2:#ff2fb0">
+        <div class="member-tile__art"><span>M</span></div>
+        <h3>M Card</h3>
+      </a>
+      <a href="#" class="member-tile reveal" style="--g1:#02102e;--g2:#ff0000">
+        <div class="member-tile__art"><span>VISA</span></div>
+        <h3>Bangkok Bank M Visa</h3>
+      </a>
+      <a href="#" class="member-tile reveal" style="--g1:#2e0202;--g2:#ffb400">
+        <div class="member-tile__art"><span>GIFT</span></div>
+        <h3>Gift Voucher &amp; Gift Card</h3>
+      </a>
+      <a href="#" class="member-tile reveal" style="--g1:#001a1c;--g2:#7dd3fc">
+        <div class="member-tile__art"><span>WELCOME</span></div>
+        <h3>Tourist Privilege</h3>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== JOIN : billboard CTA ===== -->
+  <section class="join" id="join">
+    <h2 class="join__title reveal"><span>สมัครฟรี</span><br />ไม่มีค่าใช้จ่าย</h2>
+    <p class="join__sub reveal">สมัครออนไลน์ได้ใน 2 นาที หรือที่จุดบริการ M Card ทุกสาขา</p>
+    <div class="hero__cta reveal">
+      <a href="#" class="pill pill--light pill--lg">สมัคร M Card เลย</a>
+      <a href="#" class="pill pill--outline pill--lg">ค้นหาจุดบริการ</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <span class="footer__logo">M<em>Card</em></span>
+        <p>บัตรสมาชิกที่ให้คุณมากกว่า จาก The Mall Group</p>
+        <p class="footer__call">M Card Call Center <strong>02 789 5555</strong></p>
+      </div>
+      <div class="footer__col">
+        <h4>บริการ</h4>
+        <a href="#">เกี่ยวกับ M Card</a>
+        <a href="#">โปรโมชั่น</a>
+        <a href="#">M Service</a>
+        <a href="#">M Travel</a>
+        <a href="#">M Junior Club</a>
+      </div>
+      <div class="footer__col">
+        <h4>ในเครือ</h4>
+        <a href="#">The Mall Lifestore</a>
+        <a href="#">Emporium · EmQuartier</a>
+        <a href="#">Siam Paragon</a>
+        <a href="#">Gourmet Market</a>
+        <a href="#">Monline.com</a>
+      </div>
+      <div class="footer__col">
+        <h4>ติดตามเรา</h4>
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+        <a href="#">X</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 M Card — The Mall Group. สงวนลิขสิทธิ์</span>
+      <div>
+        <a href="#">เงื่อนไขการให้บริการ</a>
+        <a href="#">นโยบายความเป็นส่วนตัว</a>
+        <a href="#">นโยบายคุกกี้</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
